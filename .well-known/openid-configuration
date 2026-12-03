@@ -1,0 +1,27 @@
+{
+ "issuer": "https://remypol.github.io/octo-oidc-lab",
+ "token_endpoint": "https://remypol.github.io/octo-oidc-lab/token/v1",
+ "jwks_uri": "https://remypol.github.io/octo-oidc-lab/.well-known/jwks.json",
+ "subject_types_supported": [
+  "public",
+  "pairwise"
+ ],
+ "response_types_supported": [
+  "id_token"
+ ],
+ "claims_supported": [
+  "sub",
+  "aud",
+  "exp",
+  "iat",
+  "iss",
+  "iat",
+  "nbf"
+ ],
+ "id_token_signing_alg_values_supported": [
+  "RS256"
+ ],
+ "scopes_supported": [
+  "openid"
+ ]
+}
